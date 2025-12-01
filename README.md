@@ -1,4 +1,5 @@
 🎓 README: Progressão de Estudos em Linguagem C
+
 Este repositório documenta uma série de exercícios e implementações focadas em demonstrar os conceitos fundamentais da Linguagem C, organizados por complexidade, desde a estrutura sequencial até a modularização de código.
 
 O tema central é o Cálculo e Análise de Notas de alunos, com cada etapa adicionando uma nova camada de funcionalidade e aprendizado.
